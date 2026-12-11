@@ -603,6 +603,38 @@
       display: block;
     }
 
+    /* Блок: Видеоплеер буктрейлера */
+    .trailer-shell {
+      background: var(--bg-card);
+      border: 1px solid var(--soap);
+      border-radius: var(--radius);
+      padding: 14px;
+      box-shadow: 0 22px 55px rgba(0, 0, 0, 0.55), 0 0 32px rgba(240, 93, 124, 0.12);
+    }
+
+    .trailer-video {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      display: block;
+      background: #000;
+      border-radius: 3px;
+    }
+
+    .trailer-caption {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .trailer-caption strong {
+      color: var(--text);
+    }
+
     /* Блок 5: Квиз */
     .quiz-card {
       background: var(--bg-card);
@@ -774,6 +806,7 @@
         <a href="#systems">Две системы</a>
         <a href="#symbols">Символы</a>
         <a href="#clues">Подсказки автора</a>
+        <a href="#trailer">Буктрейлер</a>
         <a href="#quiz">Тест</a>
       </nav>
       <button class="btn-passport" id="openPassport">Паспорт проекта</button>
@@ -796,7 +829,8 @@
           </p>
           <div class="hero-actions">
             <a href="#myths" class="btn-primary">Разобрать мифы ↓</a>
-            <a href="#quiz" class="btn-ghost">Пройти тест по книге</a>
+            <a href="#trailer" class="btn-ghost">▶ Смотреть буктрейлер</a>
+            <a href="#quiz" class="btn-ghost">Пройти тест</a>
           </div>
         </div>
         <div class="book-cover-wrap">
@@ -916,9 +950,28 @@
       <div class="clues-list" id="cluesList"></div>
     </section>
 
-    <!-- БЛОК 5: КВИЗ -->
+    <!-- БЛОК 5: БУКТРЕЙЛЕР -->
+    <section id="trailer">
+      <div class="section-tag">05 / Авторский буктрейлер</div>
+      <h2>Буктрейлер к роману «Бойцовский клуб»</h2>
+      <p class="section-lead">
+        Короткий ролик (48 секунд) со студийной озвучкой, построенный на главном контрасте книги:
+        от офисной рутины и иллюзии свободы — к осознанию новой ловушки.
+      </p>
+      <div class="trailer-shell">
+        <video class="trailer-video" controls playsinline preload="metadata" src="trailer.mp4">
+          Ваш браузер не поддерживает воспроизведение видео.
+        </video>
+        <div class="trailer-caption">
+          <span><strong>Режиссёрская версия</strong> · 1080p · Русская озвучка</span>
+          <span>Автор проекта: Рочев Захар · 10 класс, школа № 4</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- БЛОК 6: КВИЗ -->
     <section id="quiz">
-      <div class="section-tag">05 / Интерактивная проверка</div>
+      <div class="section-tag">06 / Интерактивная проверка</div>
       <h2>Попались ли бы вы на удочку Тайлера?</h2>
       <p class="section-lead">
         5 вопросов по тексту романа и авторскому замыслу. Проверьте, отличаете ли вы
